@@ -147,7 +147,7 @@ preprocessed_data.csv        Gender, age, and symptom list (1,000 rows)
 requirements.txt             Python packages
 ```
 
-The repository also tracks a `__pycache__/` folder with compiled Python files and a `docs/` folder.
+The repository also has a `.gitignore` file. Git does not track compiled Python files (`__pycache__/`).
 
 ## Testing & Evaluation
 
@@ -196,7 +196,7 @@ This is a personal project. Open an issue to report a bug or suggest a change.
 
 ## License & Ownership
 
-This repository has no licence file, so default copyright applies.
+No licence file; all rights reserved by the author.
 
 `patient_symptoms.csv` and `preprocessed_data.csv` contain patient symptom records. The repository does not say where this data comes from or under what terms you can use it.
 
